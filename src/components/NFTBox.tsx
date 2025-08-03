@@ -10,7 +10,6 @@ interface NFTBoxProps {
     contractAddress: string
     price: string
 }
-
 export default function NFTBox({ tokenId, contractAddress, price }: NFTBoxProps) {
     const [nftImageUrl, setNftImageUrl] = useState<string | null>(null)
     const [isLoadingImage, setIsLoadingImage] = useState(false)
